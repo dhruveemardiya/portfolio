@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ArrowUpRight, ExternalLink, Github } from 'lucide-react'
+import { ArrowUpRight, Github } from 'lucide-react'
 
 export default function ProjectCard({ project, index = 0 }) {
   return (
@@ -27,11 +27,14 @@ export default function ProjectCard({ project, index = 0 }) {
         ))}
       </div>
       <div className="project-actions">
-        <a href="#" onClick={(e) => e.preventDefault()} aria-label="GitHub placeholder">
+        <a
+          href={project.github || '#'}
+          target={project.github ? '_blank' : undefined}
+          rel={project.github ? 'noreferrer noopener' : undefined}
+          onClick={project.github ? undefined : (e) => e.preventDefault()}
+          aria-label={project.github ? `${project.name} GitHub repository` : 'GitHub placeholder'}
+        >
           <Github size={16} /> GitHub
-        </a>
-        <a href="#" onClick={(e) => e.preventDefault()} aria-label="Live demo placeholder">
-          <ExternalLink size={16} /> Live demo
         </a>
       </div>
     </motion.article>

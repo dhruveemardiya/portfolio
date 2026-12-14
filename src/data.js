@@ -79,7 +79,7 @@ export const skills = [
   },
 ]
 export const projects = [
-  { number: '01', name: 'AI Document Chatbot', type: 'AI / GENERATIVE AI', description: 'A document-grounded assistant that answers questions from PDFs and company documents using retrieval-augmented generation.', tech: ['Python', 'LangChain', 'FAISS', 'OpenAI API', 'FastAPI', 'RAG'], accent: 'violet' },
-  { number: '02', name: 'ShopVista', type: 'FULL STACK DEVELOPMENT', description: 'A full-stack e-commerce platform with product discovery, cart, order processing and user management.', tech: ['Django', 'DRF', 'React', 'MySQL', 'REST APIs'], accent: 'blue' },
-  { number: '03', name: 'Footwear Management System', type: 'WEB APPLICATION', description: 'A business management solution for footwear inventory, sales and customer records.', tech: ['Python', 'Django', 'MySQL', 'HTML', 'CSS', 'JavaScript'], accent: 'pink' },
+  { number: '01', name: 'ShopVista', type: 'FULL STACK DEVELOPMENT', description: 'A full-stack e-commerce platform with product discovery, cart, order processing and user management.', tech: ['Django', 'DRF', 'React', 'MySQL', 'REST APIs'], accent: 'blue', github: 'https://github.com/dhruveemardiya/shopvista', demo: 'https://shopvista-ten.vercel.app/' },
+  { number: '02', name: 'Footwear Management System', type: 'WEB APPLICATION', description: 'A business management solution for footwear inventory, sales and customer records.', tech: ['Python', 'Django', 'MySQL', 'HTML', 'CSS', 'JavaScript'], accent: 'pink' },
+  { number: '03', name: 'Hospital Management System', type: 'DESKTOP APPLICATION', description: 'A desktop application to manage patient records, appointment scheduling and billing workflows, streamlining day-to-day healthcare administration.', tech: ['Python', 'Tkinter', 'MySQL'], accent: 'violet', github: 'https://github.com/dhruveemardiya/HMS' },
 ]
